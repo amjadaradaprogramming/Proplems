@@ -2,11 +2,14 @@
 //
 
 #include <iostream>
-using  namespace std;
+#include <string>
+#include <iomanip>
+#include <vector>
+using namespace std;
 
 int main()
 {
-  cout << "Hello World!\n";
+  
 }
 
 
